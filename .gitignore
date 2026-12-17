@@ -1,0 +1,4 @@
+node_modules/
+com.bd9430.tapo.sdPlugin/bin/
+com.bd9430.tapo.sdPlugin/logs/
+*.streamDeckPlugin
